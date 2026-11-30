@@ -2168,10 +2168,10 @@
       <div class="card">
         <h2>🗺️ Propuestas de Itinerario con Fotos de Atracciones</h2>
         <p style="margin-bottom: 18px; color: var(--text-muted);">
-          21 noches netas en Europa. Hacé clic en cualquiera de las 4 propuestas para ver su detalle con fotos, paradas y desplegar el itinerario día por día recomendado con transportes:
+          21 noches netas en Europa. Hacé clic en cualquiera de las 5 propuestas para ver su detalle con fotos, paradas y desplegar el itinerario día por día recomendado con transportes:
         </p>
 
-        <!-- SELECTOR DE ITINERARIO (4 OPCIONES DEFINITIVAS) -->
+        <!-- SELECTOR DE ITINERARIO (5 OPCIONES DEFINITIVAS) -->
         <div class="itinerary-selector-wrap">
           <div class="itinerary-selector">
             <button class="itin-btn active" onclick="switchItinerary('opt-1')">
@@ -2193,6 +2193,11 @@
               <span class="itin-btn-badge" style="background:#0d9488;">⛵ Opción 4 (Base Única Paros · Sin Mudar Valijas)</span>
               <span class="itin-btn-title">Italia Profunda + Hub Paros (7n)</span>
               <span class="itin-btn-sub">9n Italia + 12n Grecia · Roma (5n) · Nápoles & Amalfi (4n) · Atenas (3n) · Paros Base Única (7n: Antíparos, Naxos, Delos & Mykonos) · Atenas (2n)</span>
+            </button>
+            <button class="itin-btn" onclick="switchItinerary('opt-5')">
+              <span class="itin-btn-badge" style="background:#ea580c;">🏺 Opción 5 (Gran Tour: Sur Italia + Paros + Grecia Clásica)</span>
+              <span class="itin-btn-title">Roma, Nápoles, Puglia + Paros (5n) & Delfos/Peloponeso</span>
+              <span class="itin-btn-sub">10n Italia + 11n Grecia · Roma (3n) · Nápoles & Amalfi (4n) · Puglia (3n) · Atenas/Acrópolis (2n) · Paros Pascua (5n) · Delfos, Peloponeso & Atenas (4n)</span>
             </button>
           </div>
         </div>
@@ -3949,6 +3954,322 @@
           </div>
         </div>
 
+        <!-- ==================== OPCIÓN 5: GRAN TOUR SUR ITALIA + PAROS (5n) + GRECIA CLÁSICA (DELFOS & PELOPONESO) ==================== -->
+        <div id="opt-5" class="variant-card itin-option-card" style="display: none;">
+          <div class="variant-header">
+            <div class="variant-title">🏺 Opción 5: Gran Tour (Roma, Nápoles & Puglia + Paros Pascua + Delfos & Peloponeso)</div>
+            <span class="variant-pill" style="background: #ffedd5; color: #c2410c; font-weight:700;">🏺 10n Italia + 11n Grecia · Acrópolis al Llegar + Paros 5n</span>
+          </div>
+          <div class="variant-summary">
+            Roma (3n) ➔ Nápoles, Maradona, Pompeya & Amalfi (4n) ➔ Puglia: Polignano, Alberobello & Bari (3n) ➔ Atenas & Acrópolis (2n) ➔ Base Única Paros Pascua (5n: Antíparos & Naxos) ➔ Delfos, Corinto, Micenas, Nauplia, Epidauro & Atenas Cierre (4n)
+          </div>
+
+          <!-- Parada 1: Roma (3n) -->
+          <div class="stop-block">
+            <div class="stop-header stop-header-interactive" onclick="toggleDayPlan(this)" title="Hacé clic para ver o cerrar el día a día recomendado">
+              <span class="stop-city">🏛️ 1. Roma Exprés Bien Organizada (3 noches | 17 - 20 Abril)</span>
+              <span class="stop-nights">Viaje a Nápoles Mar 20 tarde · 📅 Ver día a día ▼</span>
+            </div>
+            <p style="font-size: 0.9rem; color: #475569; margin-bottom: 8px;">
+              2 días y medio intensivos con entradas anticipadas: Coliseo + Foro + Moisés (Dom 18), Vaticano + Fontana di Trevi (Lun 19), Panteón + Piazza Navona + Plaza de España (Mar 20 mañana) antes del tren vespertino a Nápoles.
+            </p>
+            <div class="attractions-grid">
+              <div class="attr-card">
+                <img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&fit=crop&w=400&q=80" alt="Coliseo Romano" loading="lazy">
+                <div class="attr-card-body">
+                  <div class="attr-title">Coliseo, Foro & Moisés</div>
+                  <div class="attr-detail">Domingo 18 completo en Roma Antigua + Trastevere.</div>
+                  <div class="attr-price">Oficial: €18 | Basílica: Gratis</div>
+                </div>
+              </div>
+              <div class="attr-card">
+                <img src="https://images.unsplash.com/photo-1531572753322-ad063cecc140?auto=format&fit=crop&w=400&q=80" alt="Vaticano" loading="lazy">
+                <div class="attr-card-body">
+                  <div class="attr-title">Vaticano & Capilla Sixtina</div>
+                  <div class="attr-detail">Lunes 19 a las 08:30 AM (sin fila).</div>
+                  <div class="attr-price">Oficial: €20 | Civitatis: €55</div>
+                </div>
+              </div>
+              <div class="attr-card">
+                <img src="https://images.unsplash.com/photo-1525874684015-58379d421a52?auto=format&fit=crop&w=400&q=80" alt="Fontana di Trevi" loading="lazy">
+                <div class="attr-card-body">
+                  <div class="attr-title">Panteón, Navona & Trevi</div>
+                  <div class="attr-detail">Paseo nocturno + mañana del martes 20.</div>
+                  <div class="attr-price">Panteón: €5 | Trevi: Gratis</div>
+                </div>
+              </div>
+            </div>
+            <button class="day-toggle-btn" onclick="toggleDayPlan(this)">
+              <span>📅 Ver Itinerario Día por Día Recomendado & Transporte</span>
+              <span class="day-btn-arrow">▼</span>
+            </button>
+            <div class="day-by-day-panel">
+              <div class="day-step-item">
+                <div class="day-step-dot"></div>
+                <div class="day-step-title"><span>Día 1: Llegada a Roma FCO (18:30)</span><span class="day-step-badge">Sábado 17 Abril</span></div>
+                <div class="day-step-desc">Aterrizaje en Fiumicino 18:30/18:40 PM. Leonardo Express a Termini (32m) o taxi (€55) al hotel y primera cena en Roma.</div>
+              </div>
+              <div class="day-step-item">
+                <div class="day-step-dot"></div>
+                <div class="day-step-title"><span>Día 2: Roma Antigua & Trastevere</span><span class="day-step-badge">Domingo 18 Abril</span></div>
+                <div class="day-step-desc">09:00 AM: Coliseo, Foro Romano y Palatino + Moisés de Miguel Ángel (San Pietro in Vincoli). Tarde: Campidoglio, Gueto Judío y cena en Trastevere.</div>
+              </div>
+              <div class="day-step-item">
+                <div class="day-step-dot"></div>
+                <div class="day-step-title"><span>Día 3: Vaticano & Noche Barroca</span><span class="day-step-badge">Lunes 19 Abril</span></div>
+                <div class="day-step-desc">08:30 AM: Museos Vaticanos, Capilla Sixtina y Basílica de San Pedro. Tarde: Castel Sant'Angelo y caminata nocturna por Fontana di Trevi iluminada.</div>
+              </div>
+              <div class="day-step-item">
+                <div class="day-step-dot"></div>
+                <div class="day-step-title"><span>Día 4: Panteón, Navona & Tren a Nápoles</span><span class="day-step-badge">Martes 20 Abril</span></div>
+                <div class="day-step-desc">Mañana: Panteón (primer turno), Piazza Navona y Piazza di Spagna. 16:30/17:00 PM: Frecciarossa Roma Termini ➔ Nápoles (1h 10m).</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Parada 2: Nápoles (4n) -->
+          <div class="stop-block">
+            <div class="stop-header stop-header-interactive" onclick="toggleDayPlan(this)" title="Hacé clic para ver o cerrar el día a día recomendado">
+              <span class="stop-city">🌋 2. Nápoles, Maradona, Pompeya & Costa Amalfitana (4 noches | 20 - 24 Abril)</span>
+              <span class="stop-nights">Viaje a Puglia Sáb 24 · 📅 Ver día a día ▼</span>
+            </div>
+            <p style="font-size: 0.9rem; color: #475569; margin-bottom: 8px;">
+              Miércoles 21: Circuito Maradoniano y Spaccanapoli. Jueves 22: Ruinas de Pompeya. Viernes 23: Costa Amalfitana en barco (Positano & Amalfi).
+            </p>
+            <div class="attractions-grid">
+              <div class="attr-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/9/93/Napoli_-_Murales_Maradona_a_Montecalvario.jpeg" alt="Mural de Maradona en Nápoles" style="object-position: center 25%;" loading="lazy">
+                <div class="attr-card-body">
+                  <div class="attr-title">Circuito Maradona & Pizza</div>
+                  <div class="attr-detail">Largo Maradona, Bar Nilo, Cristo Velado y Spaccanapoli.</div>
+                  <div class="attr-price">Miércoles 21 · A pie</div>
+                </div>
+              </div>
+              <div class="attr-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/0/0f/Pompei_Forum.jpg" alt="Ruinas de Pompeya y Vesubio" loading="lazy">
+                <div class="attr-card-body">
+                  <div class="attr-title">Ruinas de Pompeya</div>
+                  <div class="attr-detail">Jueves 22 en tren Campania Express (35 min).</div>
+                  <div class="attr-price">Oficial: €18 | Civitatis: €49</div>
+                </div>
+              </div>
+              <div class="attr-card">
+                <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=400&q=80" alt="Costa Amalfitana" loading="lazy">
+                <div class="attr-card-body">
+                  <div class="attr-title">Costa Amalfitana (Positano & Amalfi)</div>
+                  <div class="attr-detail">Viernes 23 en tren a Salerno + ferry costero.</div>
+                  <div class="attr-price">Ferry + Tren: ~€35 p/p</div>
+                </div>
+              </div>
+            </div>
+            <button class="day-toggle-btn" onclick="toggleDayPlan(this)">
+              <span>📅 Ver Itinerario Día por Día Recomendado & Transporte</span>
+              <span class="day-btn-arrow">▼</span>
+            </button>
+            <div class="day-by-day-panel">
+              <div class="day-step-item">
+                <div class="day-step-dot"></div>
+                <div class="day-step-title"><span>Día 4 (Noche): Llegada a Nápoles</span><span class="day-step-badge">Martes 20 Abril</span></div>
+                <div class="day-step-desc">Llegada a las 18:10 PM, check-in y primera cena con auténtica pizza napolitana en Sorbillo o Da Michele.</div>
+              </div>
+              <div class="day-step-item">
+                <div class="day-step-dot"></div>
+                <div class="day-step-title"><span>Día 5: Circuito Maradoniano & Centro</span><span class="day-step-badge">Miércoles 21 Abril</span></div>
+                <div class="day-step-desc">Estación Toledo, santuario Largo Maradona (Quartieri Spagnoli), Spaccanapoli, Bar Nilo, Capilla Sansevero (Cristo Velado) y paseo marítimo Lungomare.</div>
+              </div>
+              <div class="day-step-item">
+                <div class="day-step-dot"></div>
+                <div class="day-step-title"><span>Día 6: Pompeya & Museo MANN</span><span class="day-step-badge">Jueves 22 Abril</span></div>
+                <div class="day-step-desc">Tren directo Campania Express (35m) a Pompeya. 4 horas recorriendo el Foro y villas romanas. Tarde en Museo Arqueológico (MANN) o mirador de Castel Sant'Elmo.</div>
+              </div>
+              <div class="day-step-item">
+                <div class="day-step-dot"></div>
+                <div class="day-step-title"><span>Día 7: Costa Amalfitana en Barco</span><span class="day-step-badge">Viernes 23 Abril</span></div>
+                <div class="day-step-desc">Tren rápido Nápoles ➔ Salerno (40 min) y ferry costero Travelmar visitando Amalfi y Positano desde el mar.</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Parada 3: Puglia (3n) -->
+          <div class="stop-block">
+            <div class="stop-header stop-header-interactive" onclick="toggleDayPlan(this)" title="Hacé clic para ver o cerrar el día a día recomendado">
+              <span class="stop-city">🌊 3. Puglia: Polignano a Mare, Alberobello & Bari (3 noches | 24 - 27 Abril)</span>
+              <span class="stop-nights">Vuelo a Atenas Mar 27 · 📅 Ver día a día ▼</span>
+            </div>
+            <p style="font-size: 0.9rem; color: #475569; margin-bottom: 8px;">
+              Base en Polignano a Mare o Bari para conocer los acantilados del Adriático, los <em>Trulli</em> de Alberobello (UNESCO), Monopoli y Bari Vecchia antes de volar a Grecia el martes 27.
+            </p>
+            <button class="day-toggle-btn" onclick="toggleDayPlan(this)">
+              <span>📅 Ver Itinerario Día por Día Recomendado & Transporte</span>
+              <span class="day-btn-arrow">▼</span>
+            </button>
+            <div class="day-by-day-panel">
+              <div class="day-step-item">
+                <div class="day-step-dot"></div>
+                <div class="day-step-title"><span>Día 8: Tren Nápoles ➔ Bari / Polignano a Mare</span><span class="day-step-badge">Sábado 24 Abril</span></div>
+                <div class="day-step-desc">Tren Frecciargento cruzando los Apeninos (~3h 30m) hasta Bari + 25 min en tren costero a Polignano a Mare. Tarde entre acantilados, Lama Monachile y centro blanco.</div>
+              </div>
+              <div class="day-step-item">
+                <div class="day-step-dot"></div>
+                <div class="day-step-title"><span>Día 9: Alberobello (Trulli) & Valle d'Itria</span><span class="day-step-badge">Domingo 25 Abril</span></div>
+                <div class="day-step-desc">Excursión en tren regional o traslado a las casas cónicas de Alberobello (UNESCO) y pueblos blancos de Locorotondo u Ostuni.</div>
+              </div>
+              <div class="day-step-item">
+                <div class="day-step-dot"></div>
+                <div class="day-step-title"><span>Día 10: Monopoli & Bari Vecchia</span><span class="day-step-badge">Lunes 26 Abril</span></div>
+                <div class="day-step-desc">Mañana en el puerto antiguo de Monopoli; tarde en Bari Vecchia (calle de las orecchiette artesanales, Basílica de San Nicolás y paseo marítimo).</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Parada 4: Atenas Inicial (2n) -->
+          <div class="stop-block">
+            <div class="stop-header stop-header-interactive" onclick="toggleDayPlan(this)" title="Hacé clic para ver o cerrar el día a día recomendado">
+              <span class="stop-city">🏛️ 4. Atenas Inicial: ¡Acrópolis Asegurada al Llegar! (2 noches | 27 - 29 Abril)</span>
+              <span class="stop-nights">Variante A · Todo 100% Abierto · 📅 Ver día a día ▼</span>
+            </div>
+            <p style="font-size: 0.9rem; color: #475569; margin-bottom: 8px;">
+              Vuelan desde Bari a Atenas el martes 27 y el <strong>miércoles 28</strong> (día hábil normal, antes de Pascua) aseguran la <strong>Acrópolis</strong>, el Museo de la Acrópolis y Plaka sin ningún riesgo ni cierres.
+            </p>
+            <button class="day-toggle-btn" onclick="toggleDayPlan(this)">
+              <span>📅 Ver Itinerario Día por Día Recomendado & Transporte</span>
+              <span class="day-btn-arrow">▼</span>
+            </button>
+            <div class="day-by-day-panel">
+              <div class="day-step-item">
+                <div class="day-step-dot"></div>
+                <div class="day-step-title"><span>Día 11: Vuelo Bari (BRI) ➔ Atenas (ATH)</span><span class="day-step-badge">Martes 27 Abril</span></div>
+                <div class="day-step-desc">Vuelo directo Bari ➔ Atenas (1h 15m, o vía Roma con ITA). Check-in en Plaka/Monastiraki y primera cena bajo la Acrópolis iluminada.</div>
+              </div>
+              <div class="day-step-item">
+                <div class="day-step-dot"></div>
+                <div class="day-step-title"><span>Día 12: Acrópolis, Partenón, Museo & Anafiotika</span><span class="day-step-badge">Miércoles 28 Abril</span></div>
+                <div class="day-step-desc">08:00 AM: Acrópolis y Partenón (primer turno), Museo de la Acrópolis, callejuelas blancas de Anafiotika, Ágora Antigua y atardecer en Monte Licabeto.</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Parada 5: Base Única Paros (5n) -->
+          <div class="stop-block">
+            <div class="stop-header stop-header-interactive" onclick="toggleDayPlan(this)" title="Hacé clic para ver o cerrar el día a día recomendado">
+              <span class="stop-city">⛵ 5. Base Única en Paros: Parikia (5 noches | 29 Abril - 4 Mayo)</span>
+              <span class="stop-nights">Pascua en Paros + Antíparos & Naxos · 📅 Ver día a día ▼</span>
+            </div>
+            <p style="font-size: 0.9rem; color: #475569; margin-bottom: 8px;">
+              Entran en ferry el jueves 29 (antes de los feriados) y se quedan fijos hasta el martes 4 de mayo. Viven la Pascua Ortodoxa en Paros, recorren Naoussa y Lefkes en bus KTEL y hacen escapadas por el día sin valijas a <strong>Antíparos</strong> y <strong>Naxos</strong>.
+            </p>
+            <div class="attractions-grid">
+              <div class="attr-card">
+                <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=400&q=80" alt="Paros Naoussa" loading="lazy">
+                <div class="attr-card-body">
+                  <div class="attr-title">Paros (Parikia, Naoussa & Lefkes)</div>
+                  <div class="attr-detail">Buses KTEL (€2-€4) + procesión de Pascua.</div>
+                  <div class="attr-price">Ferry Pireo: ~€40,50 (4h 20m)</div>
+                </div>
+              </div>
+              <div class="attr-card">
+                <img src="https://images.unsplash.com/photo-1601581875309-fafbf2d3ed3a?auto=format&fit=crop&w=400&q=80" alt="Naxos y Antíparos" loading="lazy">
+                <div class="attr-card-body">
+                  <div class="attr-title">Escapada a Naxos & Antíparos</div>
+                  <div class="attr-detail">Ferry a Naxos (35-45m) y a Antíparos (7m, €2).</div>
+                  <div class="attr-price">Ida y vuelta en el día sin valijas</div>
+                </div>
+              </div>
+            </div>
+            <button class="day-toggle-btn" onclick="toggleDayPlan(this)">
+              <span>📅 Ver Itinerario Día por Día Recomendado & Transporte</span>
+              <span class="day-btn-arrow">▼</span>
+            </button>
+            <div class="day-by-day-panel">
+              <div class="day-step-item">
+                <div class="day-step-dot"></div>
+                <div class="day-step-title"><span>Día 13: Ferry El Pireo ➔ Paros (Parikia)</span><span class="day-step-badge">Jueves 29 Abril</span></div>
+                <div class="day-step-desc">Ferry matutino desde El Pireo (3h Seajets o 4h 20m Blue Star). Check-in por 5 noches en Parikia e Iglesia de las 100 Puertas.</div>
+              </div>
+              <div class="day-step-item">
+                <div class="day-step-dot"></div>
+                <div class="day-step-title"><span>Día 14: Lefkes & Procesión de Viernes Santo</span><span class="day-step-badge">Viernes 30 Abril</span></div>
+                <div class="day-step-desc">Bus KTEL al pueblo de montaña Lefkes y procesión nocturna con antorchas en Marpissa/Prodromos.</div>
+              </div>
+              <div class="day-step-item">
+                <div class="day-step-dot"></div>
+                <div class="day-step-title"><span>Día 15: Naoussa & Noche de Resurrección</span><span class="day-step-badge">Sábado 1 Mayo</span></div>
+                <div class="day-step-desc">Día terrestre en Paros (inmune a paros portuarios del 1/5): Naoussa, puerto veneciano, playas de Kolymbithres y misa de Resurrección a medianoche.</div>
+              </div>
+              <div class="day-step-item">
+                <div class="day-step-dot"></div>
+                <div class="day-step-title"><span>Día 16: Pascua Ortodoxa & Antíparos</span><span class="day-step-badge">Domingo 2 Mayo</span></div>
+                <div class="day-step-desc">Festejos tradicionales de Pascua Ortodoxa en Paros + escapada relajada de tarde a Antíparos (ferry 7 min desde Pounta, €2) si opera el cruce local.</div>
+              </div>
+              <div class="day-step-item">
+                <div class="day-step-dot"></div>
+                <div class="day-step-title"><span>Día 17: Excursión por el Día a Naxos</span><span class="day-step-badge">Lunes 3 Mayo</span></div>
+                <div class="day-step-desc">Ferry directo Parikia ➔ Naxos (35-45 min): Portara de Apolo, Castillo Veneciano (Kastro), almuerzo local y playa Agios Prokopios. Regreso a dormir a Paros.</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Parada 6: Delfos, Peloponeso & Atenas Cierre (4n) -->
+          <div class="stop-block">
+            <div class="stop-header stop-header-interactive" onclick="toggleDayPlan(this)" title="Hacé clic para ver o cerrar el día a día recomendado">
+              <span class="stop-city">🏺 6. Grecia Clásica: Delfos, Corinto, Micenas, Nauplia, Epidauro & Cierre (4 noches | 4 - 8 Mayo)</span>
+              <span class="stop-nights">Vuelo Paros-Atenas Mar 4 + Todo Abierto · 📅 Ver día a día ▼</span>
+            </div>
+            <p style="font-size: 0.9rem; color: #475569; margin-bottom: 8px;">
+              Vuelan <strong>Paros ➔ Atenas (40 min)</strong> el martes 4 de mayo (cero riesgo marítimo). Del 4 al 6 recorren <strong>Delfos</strong> y el circuito del <strong>Peloponeso (Corinto, Micenas, Nauplia y Epidauro)</strong> con todos los sitios arqueológicos 100% abiertos, dejando el viernes 7 libre de compras y colchón antes del regreso.
+            </p>
+            <div class="attractions-grid">
+              <div class="attr-card">
+                <img src="https://images.unsplash.com/photo-1555993539-1732b0258235?auto=format&fit=crop&w=400&q=80" alt="Delfos Grecia" loading="lazy">
+                <div class="attr-card-body">
+                  <div class="attr-title">Oráculo de Delfos</div>
+                  <div class="attr-detail">Templo de Apolo, teatro antiguo y Museo de Delfos.</div>
+                  <div class="attr-price">2h 30m de Atenas · Tour o Auto</div>
+                </div>
+              </div>
+              <div class="attr-card">
+                <img src="https://images.unsplash.com/photo-1603565816030-6b383eeb2098?auto=format&fit=crop&w=400&q=80" alt="Peloponeso Micenas y Epidauro" loading="lazy">
+                <div class="attr-card-body">
+                  <div class="attr-title">Corinto, Micenas, Nauplia & Epidauro</div>
+                  <div class="attr-detail">Canal, Puerta de los Leones, teatro de Epidauro y Nauplia.</div>
+                  <div class="attr-price">1 o 2 días (noche opcional en Nauplia)</div>
+                </div>
+              </div>
+            </div>
+            <button class="day-toggle-btn" onclick="toggleDayPlan(this)">
+              <span>📅 Ver Itinerario Día por Día Recomendado & Transporte</span>
+              <span class="day-btn-arrow">▼</span>
+            </button>
+            <div class="day-by-day-panel">
+              <div class="day-step-item">
+                <div class="day-step-dot"></div>
+                <div class="day-step-title"><span>Día 18: Vuelo Paros ➔ Atenas & Traslado a Delfos (o tarde en Atenas)</span><span class="day-step-badge">Martes 4 Mayo</span></div>
+                <div class="day-step-desc">Vuelo corto PAS ➔ ATH (40 min). Si alquilan auto 3 días en el aeropuerto ATH, manejan directo por autopista a Delfos/Arachova (2h 30m) para dormir allí; si van en tour, check-in en Atenas y tarde libre por Monastiraki.</div>
+              </div>
+              <div class="day-step-item">
+                <div class="day-step-dot"></div>
+                <div class="day-step-title"><span>Día 19: Oráculo de Delfos & Cruce a Nauplia</span><span class="day-step-badge">Miércoles 5 Mayo</span></div>
+                <div class="day-step-desc">Mañana: Sitio arqueológico y Museo de Delfos (100% abierto). Con auto: cruce por el puente Río-Antirrio hacia el Peloponeso y noche en la ciudad veneciana de Nauplia. (En tour: excursión de día completo a Delfos desde Atenas).</div>
+              </div>
+              <div class="day-step-item">
+                <div class="day-step-dot"></div>
+                <div class="day-step-title"><span>Día 20: Epidauro, Micenas & Corinto ➔ Atenas</span><span class="day-step-badge">Jueves 6 Mayo</span></div>
+                <div class="day-step-desc">Mañana en el Teatro de Epidauro y ciudadela de Micenas (Puerta de los Leones); parada en Antigua Corinto y Canal de Corinto antes de volver a Atenas. (En tour: excursión Argólida de día completo desde Atenas).</div>
+              </div>
+              <div class="day-step-item">
+                <div class="day-step-dot"></div>
+                <div class="day-step-title"><span>Día 21: Día Libre, Compras & Cena Despedida</span><span class="day-step-badge">Viernes 7 Mayo</span></div>
+                <div class="day-step-desc">Día entero de relax y colchón en Atenas: Estadio Panatenaico, compras en calle Ermou y gran cena rooftop frente a la Acrópolis iluminada.</div>
+              </div>
+              <div class="day-step-item">
+                <div class="day-step-dot"></div>
+                <div class="day-step-title"><span>Día 22: Regreso a Buenos Aires</span><span class="day-step-badge">Sábado 8 Mayo</span></div>
+                <div class="day-step-desc">Mañana tranquila, check-out y traslado al aeropuerto ATH. 19:30 PM: Vuelo ITA Airways ATH ➔ FCO (escala 1h 50m) ➔ EZE.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
         <div class="tab-nav-footer">
           <button class="tab-footer-btn" onclick="openTab('vuelos')">
             ← Anterior: 1. Vuelos
@@ -4633,6 +4954,9 @@
             <button id="map-btn-opcion4" class="map-toggle-btn" onclick="switchMapRoute('opcion4')">
               ⛵ Opción 4: Italia Profunda + Base Única Paros (7n)
             </button>
+            <button id="map-btn-opcion5" class="map-toggle-btn" onclick="switchMapRoute('opcion5')">
+              🏺 Opción 5: Roma, Nápoles, Puglia + Paros (5n) & Delfos/Peloponeso
+            </button>
             <button id="map-btn-global" class="map-toggle-btn" onclick="switchMapRoute('global')">
               ✈️ Vuelo Transatlántico (Ezeiza ↔ Europa)
             </button>
@@ -5196,6 +5520,52 @@
             <div class="stage-main">
               <div class="stage-header-line"><span class="stage-route-title">Paros ➔ Atenas Final & EZE</span><span class="stage-type-badge stage-badge-flight">Vuelo 40m + 2 Noches</span></div>
               <div class="stage-meta"><strong>6 al 8 de Mayo:</strong> Vuelo corto PAS ➔ ATH (40 min). 48 hs de margen y vuelo de regreso el Sáb 8 May 19:30 PM.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ==================== ETAPAS OPCIÓN 5 (GRAN TOUR + PAROS 5n + GRECIA CLÁSICA) ==================== -->
+        <div id="stages-opcion5" class="stages-grid" style="display: none;">
+          <div class="stage-card">
+            <div class="stage-badge-num">1</div>
+            <div class="stage-main">
+              <div class="stage-header-line"><span class="stage-route-title">EZE ➔ Roma (FCO)</span><span class="stage-type-badge stage-badge-flight">Vuelo + 3 Noches</span></div>
+              <div class="stage-meta"><strong>17 al 20 de Abril:</strong> Coliseo, Foro, Moisés, Vaticano, Panteón y Trevi. Salida a Nápoles el mar 20 por la tarde.</div>
+            </div>
+          </div>
+          <div class="stage-card">
+            <div class="stage-badge-num">2</div>
+            <div class="stage-main">
+              <div class="stage-header-line"><span class="stage-route-title">Nápoles, Maradona, Pompeya & Amalfi</span><span class="stage-type-badge stage-badge-stay">4 Noches</span></div>
+              <div class="stage-meta"><strong>20 al 24 de Abril:</strong> Circuito Maradoniano (21), Pompeya (22) y Costa Amalfitana en barco (23).</div>
+            </div>
+          </div>
+          <div class="stage-card">
+            <div class="stage-badge-num">3</div>
+            <div class="stage-main">
+              <div class="stage-header-line"><span class="stage-route-title">Puglia: Polignano, Alberobello & Bari</span><span class="stage-type-badge stage-badge-train">Tren + 3 Noches</span></div>
+              <div class="stage-meta"><strong>24 al 27 de Abril:</strong> Frecciargento a Bari/Polignano, Trulli de Alberobello, Monopoli y Bari Vecchia.</div>
+            </div>
+          </div>
+          <div class="stage-card">
+            <div class="stage-badge-num">4</div>
+            <div class="stage-main">
+              <div class="stage-header-line"><span class="stage-route-title">Bari ➔ Atenas (Acrópolis al Llegar)</span><span class="stage-type-badge stage-badge-flight">Vuelo + 2 Noches</span></div>
+              <div class="stage-meta"><strong>27 al 29 de Abril:</strong> Miércoles 28: Acrópolis, Museo y Plaka en día hábil 100% abierto antes de Pascua.</div>
+            </div>
+          </div>
+          <div class="stage-card">
+            <div class="stage-badge-num">5</div>
+            <div class="stage-main">
+              <div class="stage-header-line"><span class="stage-route-title">Paros Base Única (Pascua + Antíparos & Naxos)</span><span class="stage-type-badge stage-badge-ferry">Ferry + 5 Noches</span></div>
+              <div class="stage-meta"><strong>29 Abr al 4 May:</strong> Cruce previo a los feriados. Pascua en Paros + excursiones por el día a Antíparos y Naxos.</div>
+            </div>
+          </div>
+          <div class="stage-card">
+            <div class="stage-badge-num">6</div>
+            <div class="stage-main">
+              <div class="stage-header-line"><span class="stage-route-title">Delfos & Peloponeso (Corinto, Micenas, Nauplia, Epidauro)</span><span class="stage-type-badge stage-badge-flight">Vuelo 40m + 4 Noches</span></div>
+              <div class="stage-meta"><strong>4 al 8 de Mayo:</strong> Vuelo Paros ➔ Atenas (mar 4). Delfos (mié 5), Peloponeso (jue 6), viernes libre y regreso sáb 8 (19:30).</div>
             </div>
           </div>
         </div>
@@ -7717,6 +8087,26 @@
       { coords: [[37.0853, 25.1522], [37.5, 24.45], [37.9753, 23.7261]], color: "#10b981", weight: 4, dash: "5, 7", label: "Vuelo Interno Paros (PAS) ➔ Atenas (40 min)" }
     ];
 
+    // OPCIÓN 5 (GRAN TOUR SUR ITALIA + PAROS 5n + GRECIA CLÁSICA): ROMA (3n), NÁPOLES & AMALFI (4n), PUGLIA (3n), ATENAS (2n), PAROS (5n), DELFOS & PELOPONESO + ATENAS (4n)
+    const europeStopsOpcion5 = [
+      { name: "Roma (3n)", coords: [41.9028, 12.4964], icon: "🏛️", desc: "<strong>🏛️ Roma (3 noches | 17 - 20 Abr)</strong><br>Coliseo, Moisés, Vaticano, Panteón y Trevi.<br><span style='color:#ef4444;font-weight:700;'>🚆 Siguiente: Frecciarossa a Nápoles (1h 10m)</span>" },
+      { name: "Nápoles & Amalfi (4n)", coords: [40.8518, 14.2681], icon: "🌋", desc: "<strong>🌋 Nápoles, Maradona & Amalfi (4 noches | 20 - 24 Abr)</strong><br>Circuito Maradoniano (21), Pompeya (22) y Costa Amalfitana (23).<br><span style='color:#f59e0b;font-weight:700;'>🚆 Siguiente: Frecciargento a Puglia (3h 30m)</span>" },
+      { name: "Puglia (3n)", coords: [40.9964, 17.2186], icon: "🌊", desc: "<strong>🌊 Puglia: Polignano, Alberobello & Bari (3 noches | 24 - 27 Abr)</strong><br>Acantilados, Trulli y Bari Vecchia.<br><span style='color:#8b5cf6;font-weight:700;'>✈️ Siguiente: Vuelo Bari ➔ Atenas (Mar 27 Abr)</span>" },
+      { name: "Atenas (2n + cierre)", coords: [37.9753, 23.7261], icon: "🏛️", desc: "<strong>🏛️ Atenas (2n iniciales + cierre)</strong><br>Mié 28 Abr: Acrópolis y Museo asegurados al llegar.<br><span style='color:#0284c7;font-weight:700;'>🚢 Siguiente: Ferry a Paros (Jue 29 Abr)</span>" },
+      { name: "Paros (5n)", coords: [37.0853, 25.1522], icon: "⛵", desc: "<strong>⛵ Paros Base Única (5 noches | 29 Abr - 4 May)</strong><br>Pascua Ortodoxa + excursiones por el día a Antíparos y Naxos.<br><span style='color:#10b981;font-weight:700;'>✈️ Siguiente: Vuelo Paros ➔ Atenas (Mar 4 May)</span>" },
+      { name: "Delfos", coords: [38.4824, 22.5010], icon: "🏺", desc: "<strong>🏺 Oráculo de Delfos (4 - 5 May)</strong><br>Templo de Apolo y Museo (todo abierto post-feriados)." },
+      { name: "Peloponeso (Nauplia)", coords: [37.5673, 22.8016], icon: "🎭", desc: "<strong>🎭 Corinto, Micenas, Nauplia & Epidauro (5 - 6 May)</strong><br>Canal de Corinto, Puerta de los Leones y Teatro de Epidauro." }
+    ];
+
+    const europeLegsOpcion5 = [
+      { coords: [[41.9028, 12.4964], [40.8518, 14.2681]], color: "#ef4444", weight: 5, label: "Tren Bala Frecciarossa Roma ➔ Nápoles (1h 10m)" },
+      { coords: [[40.8518, 14.2681], [41.1171, 16.8719], [40.9964, 17.2186]], color: "#f59e0b", weight: 5, label: "Tren Frecciargento Nápoles ➔ Puglia (3h 30m)" },
+      { coords: [[41.1171, 16.8719], [39.5, 20.0], [37.9753, 23.7261]], color: "#8b5cf6", weight: 4, dash: "6, 8", label: "Vuelo Bari ➔ Atenas (Mar 27 Abr)" },
+      { coords: [[37.9429, 23.6469], [37.5, 24.4], [37.0853, 25.1522]], color: "#0284c7", weight: 4, dash: "4, 6", label: "Ferry Pireo ➔ Paros (Jue 29 Abr)" },
+      { coords: [[37.0853, 25.1522], [37.5, 24.45], [37.9753, 23.7261]], color: "#10b981", weight: 4, dash: "5, 7", label: "Vuelo Paros ➔ Atenas (Mar 4 May)" },
+      { coords: [[37.9753, 23.7261], [38.4824, 22.5010], [37.5673, 22.8016], [37.9753, 23.7261]], color: "#ea580c", weight: 4, label: "Circuito Clásico: Delfos + Peloponeso (4 - 6 May)" }
+    ];
+
     const routeData = {
       opcion1: {
         bounds: [[35.8, 11.8], [42.6, 26.6]],
@@ -7737,6 +8127,11 @@
         bounds: [[35.8, 11.8], [42.6, 26.6]],
         stops: [ezeStop, ...europeStopsOpcion4],
         legs: [...transatlanticLegs, ...europeLegsOpcion4]
+      },
+      opcion5: {
+        bounds: [[35.8, 11.8], [42.6, 26.6]],
+        stops: [ezeStop, ...europeStopsOpcion5],
+        legs: [...transatlanticLegs, ...europeLegsOpcion5]
       },
       global: {
         bounds: [[-36.5, -63.0], [46.5, 28.5]],
@@ -7804,7 +8199,7 @@
 
     function switchMapRoute(mode) {
       document.querySelectorAll('.map-toggle-btn').forEach(b => b.classList.remove('active'));
-      const btnId = mode === 'opcion1' ? 'map-btn-opcion1' : (mode === 'opcion2' ? 'map-btn-opcion2' : (mode === 'opcion3' ? 'map-btn-opcion3' : (mode === 'opcion4' ? 'map-btn-opcion4' : 'map-btn-global')));
+      const btnId = mode === 'opcion1' ? 'map-btn-opcion1' : (mode === 'opcion2' ? 'map-btn-opcion2' : (mode === 'opcion3' ? 'map-btn-opcion3' : (mode === 'opcion4' ? 'map-btn-opcion4' : (mode === 'opcion5' ? 'map-btn-opcion5' : 'map-btn-global'))));
       const activeBtn = document.getElementById(btnId);
       if (activeBtn) activeBtn.classList.add('active');
 
@@ -7813,6 +8208,7 @@
       const stages2 = document.getElementById('stages-opcion2');
       const stages3 = document.getElementById('stages-opcion3');
       const stages4 = document.getElementById('stages-opcion4');
+      const stages5 = document.getElementById('stages-opcion5');
       const badge = document.getElementById('stages-indicator-badge');
 
       if (mode === 'opcion2') {
@@ -7820,6 +8216,7 @@
         if (stages2) stages2.style.display = 'grid';
         if (stages3) stages3.style.display = 'none';
         if (stages4) stages4.style.display = 'none';
+        if (stages5) stages5.style.display = 'none';
         if (badge) {
           badge.textContent = 'Mostrando: 🏛️ Opción 2 (Alternativa Sur & Puglia)';
           badge.style.background = '#f1f5f9';
@@ -7831,6 +8228,7 @@
         if (stages2) stages2.style.display = 'none';
         if (stages3) stages3.style.display = 'grid';
         if (stages4) stages4.style.display = 'none';
+        if (stages5) stages5.style.display = 'none';
         if (badge) {
           badge.textContent = 'Mostrando: ✨ Opción 3 (Roma 5n, Nápoles & Amalfi 4n + Pascua Segura)';
           badge.style.background = '#f3e8ff';
@@ -7842,17 +8240,31 @@
         if (stages2) stages2.style.display = 'none';
         if (stages3) stages3.style.display = 'none';
         if (stages4) stages4.style.display = 'grid';
+        if (stages5) stages5.style.display = 'none';
         if (badge) {
           badge.textContent = 'Mostrando: ⛵ Opción 4 (Base Única Paros 7n · Cero Mudanzas)';
           badge.style.background = '#ccfbf1';
           badge.style.color = '#0f766e';
           badge.style.borderColor = '#99f6e4';
         }
+      } else if (mode === 'opcion5') {
+        if (stages1) stages1.style.display = 'none';
+        if (stages2) stages2.style.display = 'none';
+        if (stages3) stages3.style.display = 'none';
+        if (stages4) stages4.style.display = 'none';
+        if (stages5) stages5.style.display = 'grid';
+        if (badge) {
+          badge.textContent = 'Mostrando: 🏺 Opción 5 (Gran Tour: Sur Italia + Paros 5n + Delfos & Peloponeso)';
+          badge.style.background = '#ffedd5';
+          badge.style.color = '#c2410c';
+          badge.style.borderColor = '#fed7aa';
+        }
       } else {
         if (stages1) stages1.style.display = 'grid';
         if (stages2) stages2.style.display = 'none';
         if (stages3) stages3.style.display = 'none';
         if (stages4) stages4.style.display = 'none';
+        if (stages5) stages5.style.display = 'none';
         if (badge) {
           badge.textContent = 'Mostrando: ⭐ Opción 1 (Recomendada · Milos & Cícladas)';
           badge.style.background = '#dcfce7';
